@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Natalie Russell, personal trainer. One-on-one, small-group and online strength coaching built around how you actually live.">
 <meta property="og:title" content="Natalie Russell Training">
-<meta property="og:description" content="Strength coaching for real life. Book a free 20-minute consult.">
+<meta property="og:description" content="Strength coaching for real life. Book a free 20-minute consult online.">
 <meta property="og:url" content="https://natalierussell.training/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://natalierussell.training/">
@@ -142,7 +142,13 @@ textarea{min-height:110px;resize:vertical}
 .chips label{flex-direction:row;align-items:center;gap:6px;background:color-mix(in srgb,var(--deep-ink) 10%,transparent);padding:.45em .75em;border-radius:999px;cursor:pointer}
 .chips input{width:auto}
 .note{grid-column:1/-1;font-size:.95rem;padding:14px 16px;border-radius:6px;background:var(--accent);color:var(--accent-ink)}
-@media (max-width:760px){.contact-grid{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+.booking{background:#fff;border-radius:10px;padding:8px;min-width:0}
+.booking iframe{display:block;width:100%;min-height:900px;border:0}
+.booking-alt{padding:10px 12px 6px;font-size:.85rem;color:#55625C}
+.booking-alt a{color:#1E3A2F;font-weight:600}
+.book-steps{margin:24px 0 0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:.92rem}
+#book{scroll-margin-top:72px}
+@media (max-width:760px){.contact-grid{grid-template-columns:1fr;gap:36px}}
 
 footer.site{padding-block:28px;font-size:.85rem;color:var(--muted)}
 footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
@@ -158,8 +164,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       <li><a href="#coaching">Coaching</a></li>
       <li><a href="#start">Getting started</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#book">Book</a></li>
     </ul>
-    <a class="btn accent" href="#contact">Book a consult</a>
+    <a class="btn accent" href="#book">Book a session</a>
   </div>
 </header>
 
@@ -170,7 +177,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       <h1>Get <em>strong.</em><br>Stay that way.</h1>
       <p class="lede">One-on-one and small-group coaching built around how you actually live. Clear programs, tracked progress, and a coach who notices when the bar speed drops.</p>
       <div class="cta">
-        <a class="btn accent" href="#contact">Book a free consult</a>
+        <a class="btn accent" href="#book">Book a free consult</a>
         <a class="btn ghost" href="#coaching">See coaching options</a>
       </div>
     </div>
@@ -218,7 +225,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <li>Weekly check-in and adjustments</li>
             <li>Message support on weekdays</li>
           </ul>
-          <a class="btn" href="#contact">Ask about online</a>
+          <a class="btn" href="#book">Ask about online</a>
         </article>
         <article class="plan featured">
           <span class="tag">Most popular</span>
@@ -230,7 +237,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <li>Progress review every 4 weeks</li>
             <li>Packs of 8, 12 or 24 sessions</li>
           </ul>
-          <a class="btn accent" href="#contact">Book a consult</a>
+          <a class="btn accent" href="#book">Book a session</a>
         </article>
         <article class="plan">
           <h3>Small-group strength</h3>
@@ -241,7 +248,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <li>Individual loads on a shared plan</li>
             <li>Bring a friend or join a group</li>
           </ul>
-          <a class="btn" href="#contact">Join a group</a>
+          <a class="btn" href="#book">Join a group</a>
         </article>
       </div>
     </div>
@@ -293,51 +300,35 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <section id="book" class="contact">
     <div class="wrap contact-grid">
       <div>
-        <p class="eyebrow">Free consult</p>
-        <h2>Start with a 20-minute call</h2>
-        <p class="muted" style="margin-top:18px;max-width:40ch">Tell me a little about what you're after and I'll be in touch within one business day.</p>
+        <p class="eyebrow">Book online</p>
+        <h2>Pick a time that works</h2>
+        <p class="muted" style="margin-top:18px;max-width:40ch">New here? Start with the free 20-minute consult. Current clients can book 1:1, small-group or online check-in sessions. All times are Mountain Time, and you'll get a confirmation email right away.</p>
+        <ol class="book-steps">
+          <li>Choose a session type</li>
+          <li>Pick an open time</li>
+          <li>Add your details and confirm</li>
+        </ol>
+        <p class="muted" style="margin-top:22px;max-width:40ch;font-size:.95rem">Need to change a booking? Reschedule with at least 24 hours' notice.</p>
         <div class="contact-list">
           <span>Email: <span class="ph">natalie@yourdomain.com</span></span>
           <span>Phone: <span class="ph">(000) 000-0000</span></span>
           <span>Instagram: <span class="ph">@handle</span></span>
         </div>
       </div>
-      <form id="consult" novalidate>
-        <label>Name<input id="f-name" name="name" required autocomplete="name"></label>
-        <label>Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
-        <label class="full">Interested in
-          <span class="chips">
-            <label><input id="f-1on1" type="checkbox" name="interest" value="1:1">1:1 training</label>
-            <label><input id="f-group" type="checkbox" name="interest" value="group">Small group</label>
-            <label><input id="f-online" type="checkbox" name="interest" value="online">Online</label>
-          </span>
-        </label>
-        <label class="full">Your main goal<textarea id="f-goal" name="goal" placeholder="e.g. Get back into lifting after a year off, without my lower back flaring up."></textarea></label>
-        <div class="full"><button class="btn accent" type="submit">Request my consult</button></div>
-        <p class="note" id="f-note" hidden></p>
-      </form>
+      <div class="booking">
+        <iframe id="JotFormIFrame-263205396404051" title="Book with Natalie Russell Training" src="https://form.jotform.com/263205396404051" allow="geolocation; microphone; camera; fullscreen; payment" allowtransparency="true" scrolling="no" loading="lazy"></iframe>
+        <p class="booking-alt">Form not loading? <a href="https://form.jotform.com/263205396404051" target="_blank" rel="noopener">Open the booking page</a>.</p>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site"><div class="wrap"><span>© 2026 Natalie Russell Training</span><span>Strength coaching for real life</span></div></footer>
 
-<script>
-document.getElementById('consult').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var note = document.getElementById('f-note');
-  var name = document.getElementById('f-name').value.trim();
-  var email = document.getElementById('f-email').value.trim();
-  if (!name || !/^\S+@\S+\.\S+$/.test(email)) {
-    note.textContent = 'Add your name and a valid email so Natalie can reply.';
-  } else {
-    note.textContent = 'Thanks, ' + name.split(' ')[0] + '. This preview form isn’t connected yet. Once the site goes live, requests will go straight to Natalie.';
-  }
-  note.hidden = false;
-});
-</script>
+<script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+<script>window.jotformEmbedHandler && jotformEmbedHandler("iframe[id='JotFormIFrame-263205396404051'", "https://form.jotform.com/");</script>
 </body>
 </html>
