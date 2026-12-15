@@ -56,7 +56,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn:hover{background:var(--deep)}
 .btn.accent{background:var(--accent);color:var(--accent-ink)}
 .btn.accent:hover{filter:brightness(.95)}
-@media (max-width:720px){.nav ul{display:none}}
+@media (max-width:900px){.nav ul{display:none}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end;padding-block:64px 72px}
@@ -100,6 +100,22 @@ section + section{border-top:1px solid var(--rule)}
 .plan li{padding-left:1.3em;position:relative}
 .plan li::before{content:"";position:absolute;left:0;top:.7em;width:.6em;height:2px;background:var(--ink)}
 @media (max-width:860px){.plans{grid-template-columns:1fr}}
+
+.week{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.day{background:var(--surface);border:1px solid var(--rule);border-radius:10px;overflow:hidden;min-width:0}
+.day h3{padding:16px 20px 14px;border-bottom:1px solid var(--rule)}
+.day ul{list-style:none;margin:0;padding:0}
+.day li{display:grid;grid-template-columns:5.6rem 1fr;gap:12px;padding:14px 20px;border-bottom:1px dashed var(--rule)}
+.day li:last-child{border-bottom:0}
+.day .time{font:600 .85rem/1.75 var(--mono);white-space:nowrap}
+.day .cls{display:flex;flex-direction:column;gap:2px}
+.day b{font-weight:600}
+.day small{font-size:.88rem;color:var(--muted)}
+.week-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:28px}
+.week-cta p{color:var(--muted)}
+#classes{scroll-margin-top:60px}
+@media (max-width:960px){.week{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.week{grid-template-columns:1fr}}
 
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;border:1px solid var(--rule);border-radius:10px;background:var(--surface);overflow:hidden}
 .steps li{list-style:none;padding:26px 22px;display:flex;flex-direction:column;gap:10px;border-right:1px solid var(--rule)}
@@ -162,6 +178,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <ul>
       <li><a href="#approach">Approach</a></li>
       <li><a href="#coaching">Coaching</a></li>
+      <li><a href="#classes">Classes</a></li>
       <li><a href="#start">Getting started</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#book">Book</a></li>
@@ -248,8 +265,69 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <li>Individual loads on a shared plan</li>
             <li>Bring a friend or join a group</li>
           </ul>
-          <a class="btn" href="#book">Join a group</a>
+          <a class="btn" href="#classes">See class times</a>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="classes">
+    <div class="wrap">
+      <div class="head">
+        <h2>Weekly classes</h2>
+        <p>Small-group sessions of 3 to 6 people, so you still get coached on every lift. All times are Mountain Time, and every class is by reservation.</p>
+      </div>
+      <div class="week">
+        <article class="day">
+          <h3>Monday</h3>
+          <ul>
+            <li><span class="time">6:00 AM</span><span class="cls"><b>Strength Foundations</b><small>60 min · All levels</small></span></li>
+            <li><span class="time">12:00 PM</span><span class="cls"><b>Mobility &amp; Core</b><small>45 min · All levels</small></span></li>
+            <li><span class="time">5:30 PM</span><span class="cls"><b>Barbell Strength</b><small>60 min · Intermediate</small></span></li>
+          </ul>
+        </article>
+        <article class="day">
+          <h3>Tuesday</h3>
+          <ul>
+            <li><span class="time">6:00 AM</span><span class="cls"><b>Conditioning Circuit</b><small>45 min · All levels</small></span></li>
+            <li><span class="time">9:30 AM</span><span class="cls"><b>Return to Training</b><small>45 min · Beginner</small></span></li>
+            <li><span class="time">5:30 PM</span><span class="cls"><b>Strength Foundations</b><small>60 min · All levels</small></span></li>
+          </ul>
+        </article>
+        <article class="day">
+          <h3>Wednesday</h3>
+          <ul>
+            <li><span class="time">6:00 AM</span><span class="cls"><b>Barbell Strength</b><small>60 min · Intermediate</small></span></li>
+            <li><span class="time">12:00 PM</span><span class="cls"><b>Conditioning Circuit</b><small>45 min · All levels</small></span></li>
+            <li><span class="time">5:30 PM</span><span class="cls"><b>Mobility &amp; Core</b><small>45 min · All levels</small></span></li>
+          </ul>
+        </article>
+        <article class="day">
+          <h3>Thursday</h3>
+          <ul>
+            <li><span class="time">6:00 AM</span><span class="cls"><b>Strength Foundations</b><small>60 min · All levels</small></span></li>
+            <li><span class="time">9:30 AM</span><span class="cls"><b>Return to Training</b><small>45 min · Beginner</small></span></li>
+            <li><span class="time">5:30 PM</span><span class="cls"><b>Conditioning Circuit</b><small>45 min · All levels</small></span></li>
+          </ul>
+        </article>
+        <article class="day">
+          <h3>Friday</h3>
+          <ul>
+            <li><span class="time">6:00 AM</span><span class="cls"><b>Barbell Strength</b><small>60 min · Intermediate</small></span></li>
+            <li><span class="time">12:00 PM</span><span class="cls"><b>Mobility &amp; Core</b><small>45 min · All levels</small></span></li>
+          </ul>
+        </article>
+        <article class="day">
+          <h3>Saturday</h3>
+          <ul>
+            <li><span class="time">8:00 AM</span><span class="cls"><b>Strength Foundations</b><small>60 min · All levels</small></span></li>
+            <li><span class="time">9:15 AM</span><span class="cls"><b>Conditioning Circuit</b><small>45 min · All levels</small></span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="week-cta">
+        <a class="btn accent" href="#book">Reserve a spot</a>
+        <p>Choose the small-group session when you book. Not sure which class fits? Start with the free 20-minute consult.</p>
       </div>
     </div>
   </section>
